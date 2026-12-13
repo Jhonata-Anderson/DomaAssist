@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:paddingTop="6dp"
+    android:paddingBottom="40dp">
+
+    <Button
+        android:id="@+id/btnVoz"
+        style="@style/BotaoDoma.Principal"
+        android:text="@string/btn_voz" />
+
+    <TextView
+        android:id="@+id/txtUltimoComando"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingBottom="4dp"
+        android:textColor="@color/texto_secundario"
+        android:textSize="10sp" />
+
+    <Button
+        android:id="@+id/btnLerTudo"
+        style="@style/BotaoDoma"
+        android:text="@string/btn_ler_tudo" />
+
+    <Button
+        android:id="@+id/btnAlerta"
+        style="@style/BotaoDoma.Alerta"
+        android:text="@string/btn_alerta" />
+
+    <Button
+        android:id="@+id/btnBluetooth"
+        style="@style/BotaoDoma"
+        android:text="@string/btn_bluetooth" />
+
+    <Button
+        android:id="@+id/btnComandos"
+        style="@style/BotaoDoma"
+        android:text="@string/btn_comandos" />
+</LinearLayout>

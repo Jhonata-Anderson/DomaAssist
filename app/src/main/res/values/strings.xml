@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Doma Assist</string>
+
+    <string name="status_audio">Alto-falante %1$s · Fone BT %2$s</string>
+    <string name="btn_voz">🎤 Comando de voz</string>
+    <string name="btn_ler_tudo">🔊 Ler mensagens</string>
+    <string name="btn_alerta">⚠️ Alerta de segurança</string>
+    <string name="btn_bluetooth">🎧 Conectar fone</string>
+    <string name="btn_comandos">☰ Lista de comandos</string>
+    <string name="ultimo_comando">Você disse: “%1$s”</string>
+
+    <string name="boas_vindas">Doma Assist pronto. Toque em uma mensagem para ouvir, ou use o comando de voz.</string>
+    <string name="voce_tem_n">Você tem %1$d itens.</string>
+    <string name="nada">Não há nada para ler.</string>
+    <string name="nada_para_repetir">Ainda não li nada.</string>
+    <string name="nao_entendi">Não entendi o comando. Diga ajuda para ouvir as opções.</string>
+    <string name="ajuda_intro">Você pode dizer:</string>
+    <string name="agora_sao">Agora são %1$s.</string>
+    <string name="saidas_encontradas">Saídas de áudio encontradas: %1$s.</string>
+
+    <string name="fone_conectado">Fone Bluetooth conectado. O áudio vai sair pelo fone.</string>
+    <string name="fone_desconectado">Fone Bluetooth desconectado.</string>
+    <string name="sem_saida_titulo">Sem saída de áudio</string>
+    <string name="sem_saida_msg">Este relógio não tem alto-falante disponível. Conecte um fone Bluetooth para ouvir as mensagens.</string>
+    <string name="abrir_bluetooth">Abrir Bluetooth</string>
+    <string name="agora_nao">Agora não</string>
+    <string name="bluetooth_indisponivel">Configurações de Bluetooth indisponíveis neste dispositivo.</string>
+
+    <string name="diga_comando">Diga um comando</string>
+    <string name="sem_reconhecedor">Reconhecimento de voz indisponível. Escolha um comando.</string>
+    <string name="comandos_titulo">Comandos</string>
+
+    <string name="sem_permissao_sensor">Sem permissão para acessar o sensor de batimentos.</string>
+    <string name="sem_sensor">Este relógio não possui sensor de batimentos.</string>
+    <string name="medindo">Medindo seus batimentos. Mantenha o relógio no pulso.</string>
+    <string name="resultado_bpm">Seus batimentos estão em %1$d por minuto.</string>
+    <string name="sem_leitura">Não consegui medir os batimentos agora.</string>
+</resources>

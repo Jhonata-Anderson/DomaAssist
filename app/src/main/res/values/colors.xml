@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fundo">#FF000000</color>
+    <color name="superficie">#FF1F2329</color>
+    <color name="superficie_sel">#FF16424A</color>
+    <color name="destaque">#FF4FD1C5</color>
+    <color name="alerta">#FFE5484D</color>
+    <color name="alerta_fundo">#FF3B1416</color>
+    <color name="texto">#FFFFFFFF</color>
+    <color name="texto_secundario">#FFB8BEC7</color>
+</resources>
